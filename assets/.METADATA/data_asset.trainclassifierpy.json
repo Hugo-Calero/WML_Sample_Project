@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "name": "train_classifier.py",
+    "asset_type": "data_asset",
+    "origin_country": "us",
+    "asset_category": "USER",
+    "created_at": "2026-11-12T11:00:48Z",
+    "created": 1794481248962,
+    "asset_id": "data_asset.trainclassifierpy",
+    "asset_attributes": [
+      "data_asset",
+      "directory_asset"
+    ]
+  },
+  "entity": {
+    "data_asset": {
+      "dataset": false,
+      "mime_type": "text/x-script.python"
+    },
+    "directory_asset": {
+      "path": ""
+    }
+  },
+  "attachments": [
+    {
+      "asset_type": "data_asset",
+      "name": "train_classifier.py",
+      "mime": "text/x-script.python",
+      "object_key": "jupyterlab/train_classifier.py",
+      "object_key_is_read_only": true,
+      "created_at": "2026-11-12T11:00:48Z",
+      "id": "81e8495c-21a6-43a1-9f7e-2a720b7c1fae",
+      "is_managed": false,
+      "is_referenced": true,
+      "is_remote": false
+    }
+  ]
+}

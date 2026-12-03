@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "name": "Logistic Regression Model",
+    "asset_type": "wml_model",
+    "origin_country": "US",
+    "resource_key": "3dcd1e8a-55a1-464e-af17-cd71c49377dd",
+    "asset_category": "USER",
+    "created_at": "2026-11-12T11:04:55Z",
+    "created": 1794481495525,
+    "asset_id": "wml_model.LogisticRegressionModel",
+    "asset_attributes": [
+      "wml_model"
+    ]
+  },
+  "entity": {
+    "wml_model": {
+      "software_spec": {
+        "id": "f47ae1c3-198e-5718-b59d-2ea471561e9e"
+      },
+      "type": "scikit-learn_1.6"
+    }
+  },
+  "attachments": [
+    {
+      "asset_type": "wml_model",
+      "user_data": {
+        "content_format": "native"
+      },
+      "created_at": "2026-11-12T11:04:55Z",
+      "id": "f429e3f7-0e06-4427-bb92-d71000499715",
+      "is_managed": true,
+      "is_referenced": false,
+      "is_remote": false,
+      "transfer_complete": true
+    }
+  ]
+}
