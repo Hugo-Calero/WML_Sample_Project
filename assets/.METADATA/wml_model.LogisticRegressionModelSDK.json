@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "name": "Logistic Regression Model",
+    "name": "Logistic Regression Model SDK",
     "asset_type": "wml_model",
     "origin_country": "US",
-    "resource_key": "3dcd1e8a-55a1-464e-af17-cd71c49377dd",
+    "resource_key": "a59bc182-399d-4bfe-ae1a-ddee12de1e60",
     "asset_category": "USER",
-    "created_at": "2026-11-12T11:04:55Z",
-    "created": 1794481495525,
-    "asset_id": "wml_model.LogisticRegressionModel",
+    "created_at": "2026-12-09T14:39:51Z",
+    "created": 1796827191959,
+    "asset_id": "wml_model.LogisticRegressionModelSDK",
     "asset_attributes": [
       "wml_model"
     ]
@@ -26,8 +26,8 @@
       "user_data": {
         "content_format": "native"
       },
-      "created_at": "2026-11-12T11:04:55Z",
-      "id": "f429e3f7-0e06-4427-bb92-d71000499715",
+      "created_at": "2026-12-09T14:39:52Z",
+      "id": "fe6c8a9c-b4de-4ff8-9437-37eca326116e",
       "is_managed": true,
       "is_referenced": false,
       "is_remote": false,
