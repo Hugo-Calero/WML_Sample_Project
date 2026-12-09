@@ -32,7 +32,8 @@
       "id": "dbca78e4-c446-4cd9-870b-934d7a9f8854",
       "is_managed": false,
       "is_referenced": true,
-      "is_remote": false
+      "is_remote": false,
+      "size": 9110
     }
   ]
 }

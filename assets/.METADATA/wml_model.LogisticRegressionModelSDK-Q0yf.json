@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "name": "Logistic Regression Model SDK",
+    "asset_type": "wml_model",
+    "origin_country": "US",
+    "resource_key": "3c711af7-bc8e-4809-b194-3c0a156c8c33",
+    "asset_category": "USER",
+    "created_at": "2026-12-09T14:48:36Z",
+    "created": 1796827716109,
+    "asset_id": "wml_model.LogisticRegressionModelSDK-Q0yf",
+    "asset_attributes": [
+      "wml_model"
+    ]
+  },
+  "entity": {
+    "wml_model": {
+      "software_spec": {
+        "id": "f47ae1c3-198e-5718-b59d-2ea471561e9e"
+      },
+      "type": "scikit-learn_1.6"
+    }
+  },
+  "attachments": [
+    {
+      "asset_type": "wml_model",
+      "user_data": {
+        "content_format": "native"
+      },
+      "created_at": "2026-12-09T14:48:36Z",
+      "id": "ff310a7e-bf00-4d6e-87cd-e5c15be768b4",
+      "is_managed": true,
+      "is_referenced": false,
+      "is_remote": false,
+      "transfer_complete": true
+    }
+  ]
+}

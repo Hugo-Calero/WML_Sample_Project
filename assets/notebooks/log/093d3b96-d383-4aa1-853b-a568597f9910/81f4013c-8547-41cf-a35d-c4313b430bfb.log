@@ -1,0 +1,179 @@
+
+Cell 1:
+Collecting ibm_watson_machine_learning
+
+  Downloading ibm_watson_machine_learning-1.0.370-py3-none-any.whl.metadata (4.7 kB)
+Requirement already satisfied: requests in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm_watson_machine_learning) (2.33.1)
+Requirement already satisfied: urllib3 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm_watson_machine_learning) (2.7.0)
+
+Collecting pandas<2.2.0,>=0.24.2 (from ibm_watson_machine_learning)
+  Downloading pandas-2.1.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (18 kB)
+
+Requirement already satisfied: certifi in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm_watson_machine_learning) (2026.7.22)
+Requirement already satisfied: lomond in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm_watson_machine_learning) (0.3.3)
+Requirement already satisfied: tabulate in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm_watson_machine_learning) (0.9.0)
+Requirement already satisfied: packaging in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm_watson_machine_learning) (24.2)
+Requirement already satisfied: ibm-cos-sdk<2.15.0,>=2.12.0 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm_watson_machine_learning) (2.14.2)
+Requirement already satisfied: importlib-metadata in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm_watson_machine_learning) (7.2.1)
+Requirement already satisfied: ibm-cos-sdk-core==2.14.2 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm-cos-sdk<2.15.0,>=2.12.0->ibm_watson_machine_learning) (2.14.2)
+Requirement already satisfied: ibm-cos-sdk-s3transfer==2.14.2 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm-cos-sdk<2.15.0,>=2.12.0->ibm_watson_machine_learning) (2.14.2)
+Requirement already satisfied: jmespath<=1.0.1,>=0.10.0 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm-cos-sdk<2.15.0,>=2.12.0->ibm_watson_machine_learning) (1.0.1)
+Requirement already satisfied: python-dateutil<3.0.0,>=2.9.0 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from ibm-cos-sdk-core==2.14.2->ibm-cos-sdk<2.15.0,>=2.12.0->ibm_watson_machine_learning) (2.9.0.post0)
+
+Collecting numpy<2,>=1.26.0 (from pandas<2.2.0,>=0.24.2->ibm_watson_machine_learning)
+
+  Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+Requirement already satisfied: pytz>=2020.1 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from pandas<2.2.0,>=0.24.2->ibm_watson_machine_learning) (2025.2)
+Requirement already satisfied: tzdata>=2022.1 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from pandas<2.2.0,>=0.24.2->ibm_watson_machine_learning) (2025.2)
+Requirement already satisfied: six>=1.5 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from python-dateutil<3.0.0,>=2.9.0->ibm-cos-sdk-core==2.14.2->ibm-cos-sdk<2.15.0,>=2.12.0->ibm_watson_machine_learning) (1.17.0)
+
+Requirement already satisfied: charset_normalizer<4,>=2 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from requests->ibm_watson_machine_learning) (3.4.1)
+Requirement already satisfied: idna<4,>=2.5 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from requests->ibm_watson_machine_learning) (3.18)
+Requirement already satisfied: zipp>=0.5 in /opt/user-env/pyt6xc/lib64/python3.12/site-packages (from importlib-metadata->ibm_watson_machine_learning) (3.21.0)
+Downloading ibm_watson_machine_learning-1.0.370-py3-none-any.whl (1.3 MB)
+[?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/1.3 MB[0m [31m?[0m eta [36m-:--:--[0m
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1.3/1.3 MB[0m [31m80.5 MB/s[0m  [33m0:00:00[0m
+[?25hDownloading pandas-2.1.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (11.7 MB)
+[?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/11.7 MB[0m [31m?[0m eta [36m-:--:--[0m
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m11.7/11.7 MB[0m [31m114.3 MB/s[0m  [33m0:00:00[0m
+[?25hDownloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.0 MB)
+[?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/18.0 MB[0m [31m?[0m eta [36m-:--:--[0m
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m18.0/18.0 MB[0m [31m115.5 MB/s[0m  [33m0:00:00[0m
+[?25h
+Installing collected packages: numpy, pandas, ibm_watson_machine_learning
+[?25l[2K  Attempting uninstall: numpy
+[2K    Found existing installation: numpy 2.0.2
+
+[2K    Uninstalling numpy-2.0.2:
+
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K      Successfully uninstalled numpy-2.0.2
+   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K  Attempting uninstall: pandas
+   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [numpy]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas][2K    Found existing installation: pandas 2.2.3
+   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K    Uninstalling pandas-2.2.3:
+   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K      Successfully uninstalled pandas-2.2.3
+   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/3[0m [pandas]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━[0m [32m2/3[0m [ibm_watson_machine_learning]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━[0m [32m2/3[0m [ibm_watson_machine_learning]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━[0m [32m2/3[0m [ibm_watson_machine_learning]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━[0m [32m2/3[0m [ibm_watson_machine_learning]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━[0m [32m2/3[0m [ibm_watson_machine_learning]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━[0m [32m2/3[0m [ibm_watson_machine_learning]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━[0m [32m2/3[0m [ibm_watson_machine_learning]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━[0m [32m2/3[0m [ibm_watson_machine_learning]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━[0m [32m2/3[0m [ibm_watson_machine_learning]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m3/3[0m [ibm_watson_machine_learning]
+[?25h[1A[2K[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+autoai-libs 3.0.12 requires numpy<2.1,>=2.0.2, but you have numpy 1.26.4 which is incompatible.
+autoai-libs 3.0.12 requires pandas<2.3,>=2.2.3, but you have pandas 2.1.4 which is incompatible.
+autoai-ts-libs 5.0.9 requires numpy<2.1,>=2.0.2, but you have numpy 1.26.4 which is incompatible.
+autoai-ts-libs 5.0.9 requires pandas<2.3,>=2.2.3, but you have pandas 2.1.4 which is incompatible.
+gensim 4.3.3+ibmpyeco requires numpy==2.0.2, but you have numpy 1.26.4 which is incompatible.
+tensorflow-model-optimization 0.8.0+ibmpyeco requires numpy==2.0.2, but you have numpy 1.26.4 which is incompatible.
+text-extensions-for-pandas 0.2.2 requires pandas>=2.2.3, but you have pandas 2.1.4 which is incompatible.
+tf2onnx 1.16.1+ibmpyeco requires numpy==2.0.2, but you have numpy 1.26.4 which is incompatible.
+watson-nlp 5.10.2.3 requires numpy<2.1.0,>=2.0.0, but you have numpy 1.26.4 which is incompatible.[0m[31m
+[0m
+Successfully installed ibm_watson_machine_learning-1.0.370 numpy-1.26.4 pandas-2.1.4
+
+Cell 2:
+
+Cell 3:
+Training accuracy: 0.86
+
+Cell 4:
+
+Cell 5:
+f47ae1c3-198e-5718-b59d-2ea471561e9e
+
+/opt/user-env/pyt6xc/lib64/python3.12/site-packages/urllib3/connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'internal-nginx-svc.cpd.svc.cluster.local'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+
+Model asset created: wml_model.LogisticRegressionModelSDK-Q0yf
+
+Cell 6:
+model_id: wml_model.LogisticRegressionModelSDK-Q0yf
+metadata: {'name': 'Logistic Regression Model SDK', 'project_id': '093d3b96-d383-4aa1-853b-a568597f9910', 'resource_key': '3c711af7-bc8e-4809-b194-3c0a156c8c33', 'id': 'wml_model.LogisticRegressionModelSDK-Q0yf', 'created_at': '2026-12-09T14:48:36Z', 'owner': '1000331001'}
+
+
+Cell 7:
+Unsetting the project_id ...
+
+Model stored in space: 01a25b47-21a9-71dc-a7bc-2abf06ea7df0
